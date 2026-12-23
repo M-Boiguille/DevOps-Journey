@@ -1,0 +1,663 @@
+version: 1
+last_updated: '2026-12-23T13:41:10+00:00'
+program:
+  start_date: '2026-12-23'
+  target_end_date: '2027-03-23'
+  total_days: 60
+  total_hours: 480
+  days_completed: 0
+  hours_completed: 0
+  last_completed_date: null
+current:
+  day: 1
+  date: '2026-12-23'
+  status: planned
+levels:
+  core_total: 30
+  core_level_3_or_4: 0
+  standard_total: 50
+  standard_level_2_or_more: 0
+  patterns_seen: 0
+skills:
+- id: 01-code-001
+  name: Trunk-based development
+  tier: core
+  week: 1
+  level: 0
+  target_level: 4
+  review_stage: 0
+  next_review: null
+- id: 01-code-002
+  name: Petits lots (small batches)
+  tier: core
+  week: 1
+  level: 0
+  target_level: 3
+  review_stage: 0
+  next_review: null
+- id: 01-code-011
+  name: Conventional commits
+  tier: standard
+  week: 1
+  level: 0
+  target_level: 2
+  review_stage: 0
+  next_review: null
+- id: 01-code-007
+  name: Branche principale protégée
+  tier: standard
+  week: 1
+  level: 0
+  target_level: 2
+  review_stage: 0
+  next_review: null
+- id: 09-tests-qualite-001
+  name: Pyramide des tests
+  tier: core
+  week: 1
+  level: 0
+  target_level: 3
+  review_stage: 0
+  next_review: null
+- id: 09-tests-qualite-013
+  name: Test unitaire
+  tier: standard
+  week: 1
+  level: 0
+  target_level: 2
+  review_stage: 0
+  next_review: null
+- id: 09-tests-qualite-014
+  name: Test d'intégration
+  tier: standard
+  week: 1
+  level: 0
+  target_level: 2
+  review_stage: 0
+  next_review: null
+- id: 12-documentation-001
+  name: Docs as code
+  tier: standard
+  week: 1
+  level: 0
+  target_level: 2
+  review_stage: 0
+  next_review: null
+- id: 04-plateforme-runtime-002
+  name: Build multi-étapes
+  tier: core
+  week: 2
+  level: 0
+  target_level: 3
+  review_stage: 0
+  next_review: null
+- id: 04-plateforme-runtime-003
+  name: Image sans root
+  tier: core
+  week: 2
+  level: 0
+  target_level: 3
+  review_stage: 0
+  next_review: null
+- id: 04-plateforme-runtime-001
+  name: Image minimale
+  tier: standard
+  week: 2
+  level: 0
+  target_level: 2
+  review_stage: 0
+  next_review: null
+- id: 04-plateforme-runtime-007
+  name: Image épinglée par digest
+  tier: standard
+  week: 2
+  level: 0
+  target_level: 2
+  review_stage: 0
+  next_review: null
+- id: 02-ci-cd-release-001
+  name: Continuous integration
+  tier: core
+  week: 2
+  level: 0
+  target_level: 4
+  review_stage: 0
+  next_review: null
+- id: 02-ci-cd-release-002
+  name: Pipeline as code
+  tier: core
+  week: 2
+  level: 0
+  target_level: 3
+  review_stage: 0
+  next_review: null
+- id: 02-ci-cd-release-013
+  name: Gates de qualité
+  tier: standard
+  week: 2
+  level: 0
+  target_level: 2
+  review_stage: 0
+  next_review: null
+- id: 02-ci-cd-release-007
+  name: Cache de build
+  tier: standard
+  week: 2
+  level: 0
+  target_level: 2
+  review_stage: 0
+  next_review: null
+- id: 13-environnements-dev-013
+  name: Docker Compose local
+  tier: standard
+  week: 2
+  level: 0
+  target_level: 2
+  review_stage: 0
+  next_review: null
+- id: 02-ci-cd-release-020
+  name: Artefact immuable
+  tier: core
+  week: 3
+  level: 0
+  target_level: 3
+  review_stage: 0
+  next_review: null
+- id: 02-ci-cd-release-046
+  name: Rollback testé
+  tier: core
+  week: 3
+  level: 0
+  target_level: 3
+  review_stage: 0
+  next_review: null
+- id: 02-ci-cd-release-037
+  name: Tests de fumée post-déploiement
+  tier: standard
+  week: 3
+  level: 0
+  target_level: 2
+  review_stage: 0
+  next_review: null
+- id: 03-infrastructure-023
+  name: Infrastructure immuable
+  tier: core
+  week: 3
+  level: 0
+  target_level: 3
+  review_stage: 0
+  next_review: null
+- id: 14-reseau-edge-027
+  name: TLS partout
+  tier: standard
+  week: 3
+  level: 0
+  target_level: 2
+  review_stage: 0
+  next_review: null
+- id: 07-securite-022
+  name: Zéro secret statique dans le code
+  tier: core
+  week: 3
+  level: 0
+  target_level: 3
+  review_stage: 0
+  next_review: null
+- id: 12-documentation-009
+  name: Runbook
+  tier: standard
+  week: 3
+  level: 0
+  target_level: 2
+  review_stage: 0
+  next_review: null
+- id: 03-infrastructure-054
+  name: Backup & restore
+  tier: standard
+  week: 3
+  level: 0
+  target_level: 2
+  review_stage: 0
+  next_review: null
+- id: 03-infrastructure-001
+  name: Infrastructure déclarative
+  tier: core
+  week: 4
+  level: 0
+  target_level: 4
+  review_stage: 0
+  next_review: null
+- id: 03-infrastructure-004
+  name: Plan / dry-run avant application
+  tier: standard
+  week: 4
+  level: 0
+  target_level: 2
+  review_stage: 0
+  next_review: null
+- id: 07-securite-005
+  name: Moindre privilège
+  tier: core
+  week: 4
+  level: 0
+  target_level: 3
+  review_stage: 0
+  next_review: null
+- id: 07-securite-013
+  name: Authentification fédérée (SSO, OIDC, SAML)
+  tier: standard
+  week: 4
+  level: 0
+  target_level: 2
+  review_stage: 0
+  next_review: null
+- id: 07-securite-015
+  name: Autorisation RBAC / ABAC / ReBAC
+  tier: core
+  week: 4
+  level: 0
+  target_level: 3
+  review_stage: 0
+  next_review: null
+- id: 16-finops-greenops-007
+  name: Budgets et alertes
+  tier: core
+  week: 4
+  level: 0
+  target_level: 4
+  review_stage: 0
+  next_review: null
+- id: 16-finops-greenops-003
+  name: Allocation par tags
+  tier: standard
+  week: 4
+  level: 0
+  target_level: 2
+  review_stage: 0
+  next_review: null
+- id: 17-anti-patterns-002
+  name: ClickOps
+  tier: standard
+  week: 4
+  level: 0
+  target_level: 2
+  review_stage: 0
+  next_review: null
+- id: 03-infrastructure-006
+  name: State distant
+  tier: core
+  week: 5
+  level: 0
+  target_level: 3
+  review_stage: 0
+  next_review: null
+- id: 03-infrastructure-007
+  name: Verrouillage du state
+  tier: standard
+  week: 5
+  level: 0
+  target_level: 2
+  review_stage: 0
+  next_review: null
+- id: 03-infrastructure-008
+  name: Modules réutilisables
+  tier: standard
+  week: 5
+  level: 0
+  target_level: 2
+  review_stage: 0
+  next_review: null
+- id: 07-securite-017
+  name: Identité fédérée CI → cloud (OIDC)
+  tier: core
+  week: 5
+  level: 0
+  target_level: 4
+  review_stage: 0
+  next_review: null
+- id: 07-securite-018
+  name: Identités de charge de travail (SPIFFE/SPIRE, managed identity)
+  tier: core
+  week: 5
+  level: 0
+  target_level: 3
+  review_stage: 0
+  next_review: null
+- id: 03-infrastructure-017
+  name: Secrets hors du code IaC
+  tier: standard
+  week: 5
+  level: 0
+  target_level: 2
+  review_stage: 0
+  next_review: null
+- id: 12-documentation-006
+  name: ADR (Architecture Decision Record)
+  tier: standard
+  week: 5
+  level: 0
+  target_level: 2
+  review_stage: 0
+  next_review: null
+- id: 03-infrastructure-016
+  name: Pipeline IaC
+  tier: standard
+  week: 5
+  level: 0
+  target_level: 2
+  review_stage: 0
+  next_review: null
+- id: 04-plateforme-runtime-016
+  name: Boucle de réconciliation (control loop)
+  tier: core
+  week: 6
+  level: 0
+  target_level: 3
+  review_stage: 0
+  next_review: null
+- id: 04-plateforme-runtime-039
+  name: Readiness probe
+  tier: core
+  week: 6
+  level: 0
+  target_level: 3
+  review_stage: 0
+  next_review: null
+- id: 02-ci-cd-release-065
+  name: GitOps pull-based
+  tier: core
+  week: 6
+  level: 0
+  target_level: 4
+  review_stage: 0
+  next_review: null
+- id: 04-plateforme-runtime-034
+  name: Ingress / egress gateway
+  tier: standard
+  week: 6
+  level: 0
+  target_level: 2
+  review_stage: 0
+  next_review: null
+- id: 04-plateforme-runtime-044
+  name: Requests & limits
+  tier: standard
+  week: 6
+  level: 0
+  target_level: 2
+  review_stage: 0
+  next_review: null
+- id: 04-plateforme-runtime-046
+  name: Autoscaling horizontal
+  tier: standard
+  week: 6
+  level: 0
+  target_level: 2
+  review_stage: 0
+  next_review: null
+- id: 07-securite-019
+  name: Secrets management
+  tier: standard
+  week: 6
+  level: 0
+  target_level: 2
+  review_stage: 0
+  next_review: null
+- id: 04-plateforme-runtime-010
+  name: Scan d'image
+  tier: core
+  week: 7
+  level: 0
+  target_level: 3
+  review_stage: 0
+  next_review: null
+- id: 07-securite-050
+  name: SBOM
+  tier: standard
+  week: 7
+  level: 0
+  target_level: 2
+  review_stage: 0
+  next_review: null
+- id: 07-securite-051
+  name: Signature d'artefacts
+  tier: standard
+  week: 7
+  level: 0
+  target_level: 2
+  review_stage: 0
+  next_review: null
+- id: 07-securite-026
+  name: Moindre privilège des pipelines
+  tier: core
+  week: 7
+  level: 0
+  target_level: 3
+  review_stage: 0
+  next_review: null
+- id: 07-securite-046
+  name: Secret scanning
+  tier: standard
+  week: 7
+  level: 0
+  target_level: 2
+  review_stage: 0
+  next_review: null
+- id: 03-infrastructure-021
+  name: Policy as code
+  tier: standard
+  week: 7
+  level: 0
+  target_level: 2
+  review_stage: 0
+  next_review: null
+- id: 16-finops-greenops-015
+  name: Extinction planifiée
+  tier: core
+  week: 7
+  level: 0
+  target_level: 3
+  review_stage: 0
+  next_review: null
+- id: 16-finops-greenops-019
+  name: Suppression des ressources orphelines
+  tier: standard
+  week: 7
+  level: 0
+  target_level: 2
+  review_stage: 0
+  next_review: null
+- id: 06-observabilite-002
+  name: Trois piliers
+  tier: core
+  week: 8
+  level: 0
+  target_level: 3
+  review_stage: 0
+  next_review: null
+- id: 06-observabilite-004
+  name: Logs structurés
+  tier: standard
+  week: 8
+  level: 0
+  target_level: 2
+  review_stage: 0
+  next_review: null
+- id: 06-observabilite-013
+  name: Traces distribuées
+  tier: standard
+  week: 8
+  level: 0
+  target_level: 2
+  review_stage: 0
+  next_review: null
+- id: 06-observabilite-021
+  name: Méthode RED
+  tier: standard
+  week: 8
+  level: 0
+  target_level: 2
+  review_stage: 0
+  next_review: null
+- id: 05-fiabilite-001
+  name: SLI (indicateur)
+  tier: core
+  week: 8
+  level: 0
+  target_level: 4
+  review_stage: 0
+  next_review: null
+- id: 05-fiabilite-002
+  name: SLO (objectif)
+  tier: core
+  week: 8
+  level: 0
+  target_level: 4
+  review_stage: 0
+  next_review: null
+- id: 05-fiabilite-006
+  name: Alerte sur les symptômes
+  tier: standard
+  week: 8
+  level: 0
+  target_level: 2
+  review_stage: 0
+  next_review: null
+- id: 05-fiabilite-004
+  name: Budget d'erreur
+  tier: core
+  week: 9
+  level: 0
+  target_level: 3
+  review_stage: 0
+  next_review: null
+- id: 05-fiabilite-015
+  name: Timeout
+  tier: standard
+  week: 9
+  level: 0
+  target_level: 2
+  review_stage: 0
+  next_review: null
+- id: 05-fiabilite-017
+  name: Retry avec backoff exponentiel + jitter
+  tier: standard
+  week: 9
+  level: 0
+  target_level: 2
+  review_stage: 0
+  next_review: null
+- id: 05-fiabilite-021
+  name: Circuit breaker
+  tier: standard
+  week: 9
+  level: 0
+  target_level: 2
+  review_stage: 0
+  next_review: null
+- id: 05-fiabilite-069
+  name: Test de charge
+  tier: standard
+  week: 9
+  level: 0
+  target_level: 2
+  review_stage: 0
+  next_review: null
+- id: 05-fiabilite-066
+  name: Game day
+  tier: standard
+  week: 9
+  level: 0
+  target_level: 2
+  review_stage: 0
+  next_review: null
+- id: 03-infrastructure-058
+  name: Test de restauration
+  tier: core
+  week: 9
+  level: 0
+  target_level: 4
+  review_stage: 0
+  next_review: null
+- id: 15-incidents-034
+  name: Post-mortem sans blâme
+  tier: core
+  week: 9
+  level: 0
+  target_level: 4
+  review_stage: 0
+  next_review: null
+- id: 03-infrastructure-053
+  name: RPO / RTO
+  tier: standard
+  week: 9
+  level: 0
+  target_level: 2
+  review_stage: 0
+  next_review: null
+- id: 12-documentation-004
+  name: C4 model
+  tier: standard
+  week: 10
+  level: 0
+  target_level: 2
+  review_stage: 0
+  next_review: null
+- id: 12-documentation-002
+  name: Docs près du code
+  tier: standard
+  week: 10
+  level: 0
+  target_level: 2
+  review_stage: 0
+  next_review: null
+- id: 07b-securite-approfondie-001
+  name: Threat modeling
+  tier: standard
+  week: 10
+  level: 0
+  target_level: 2
+  review_stage: 0
+  next_review: null
+- id: 16-finops-greenops-011
+  name: Coût comme exigence non fonctionnelle
+  tier: standard
+  week: 10
+  level: 0
+  target_level: 2
+  review_stage: 0
+  next_review: null
+- id: 10-organisation-025
+  name: Rétrospective
+  tier: standard
+  week: 10
+  level: 0
+  target_level: 2
+  review_stage: 0
+  next_review: null
+- id: 09-tests-qualite-080
+  name: Definition of Done
+  tier: standard
+  week: 10
+  level: 0
+  target_level: 2
+  review_stage: 0
+  next_review: null
+- id: 07-securite-007
+  name: Sûr par défaut
+  tier: standard
+  week: 10
+  level: 0
+  target_level: 2
+  review_stage: 0
+  next_review: null
+- id: 09-tests-qualite-033
+  name: Test de sécurité
+  tier: standard
+  week: 10
+  level: 0
+  target_level: 2
+  review_stage: 0
+  next_review: null
+history: []
+weekly: []

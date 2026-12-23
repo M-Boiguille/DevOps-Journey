@@ -1,0 +1,150 @@
+version: 1
+title: Coach Spirale — Sprint 12 semaines vers l'emploi IT
+calendar:
+  start_date: '2026-12-23'
+  target_end_date: '2027-03-23'
+  total_days: 60
+  total_hours: 480
+  note: 60 jours de 8 h répartis sur les jours travaillés ; 25 déc. 2026 et 1er janv. 2027 en repos ; fin projetée au 18 mars
+    2027 avec 3 jours de marge.
+weeks:
+- week: 1
+  spiral: 1. Livrer (local → prod)
+  theme: Setup, Linux, Git/GitHub pro, fil rouge v0 (API + base + UI), tests
+  mission: Poser le socle professionnel et livrer la v0 locale du Carnet de candidatures.
+  certification: AZ-900 lancé — Microsoft Learn (Describe cloud concepts), 1 h 30 par jour.
+  soft_skill: Apprendre à apprendre, poser une question technique.
+  career: CV v1, LinkedIn, GitHub, liste 40 offres, 5 contacts, dépôt public.
+  proof: Dépôt DevOps-Journey, fil rouge v0 (API + SQLite + UI + 2 tests verts), README clair, premier commit.
+  resources:
+  - 'Microsoft Learn — AZ-900 : Describe cloud concepts'
+  - KodeKloud — Linux basics / Git & GitHub
+  - 'Python stdlib : sqlite3, http.server, unittest'
+- week: 2
+  spiral: 1. Livrer (local → prod)
+  theme: Docker, Dockerfile multi-étapes non-root, Compose, CI GitHub Actions (lint, tests, build, scan), GHCR
+  mission: Conteneuriser le Carnet de candidatures et mettre en place une CI fiable qui construit et publie une image.
+  certification: AZ-900 — passer l'examen début janvier (fin S2 / début S3).
+  soft_skill: Écriture technique, méthode de debug.
+  career: CV ciblé, LinkedIn v1, 3 entretiens d'information, 1 post, 3 candidatures support/cloud.
+  proof: Dockerfile multi-étapes non-root, Compose local, CI verte (lint + tests + build + scan) et image GHCR.
+  resources:
+  - KodeKloud — Docker labs
+  - 'Microsoft Learn — AZ-900 : Describe Azure architecture and services'
+- week: 3
+  spiral: 1. Livrer (local → prod)
+  theme: Artefact immuable, release, rollback, smoke tests, déploiement Hetzner/KodeBox (TLS, firewall, sauvegardes, logs),
+    runbook
+  mission: Déployer la v0 sur Hetzner/KodeBox avec HTTPS, sauvegardes et procédure de rollback testée.
+  certification: AZ-104 démarré.
+  soft_skill: Feedback/review, documentation.
+  career: '5–8 candidatures, 1 contribution doc/OSS, 1 post, preuve : URL publique + rollback testé.'
+  proof: URL publique HTTPS, rollback testé, sauvegarde/restauration de la base, runbook d'exploitation.
+  resources:
+  - KodeKloud — Linux services / networking
+  - Microsoft Learn — AZ-900 practice assessment
+- week: 4
+  spiral: 2. Transposer (Azure)
+  theme: 'Azure : RG, Entra ID, RBAC, réseau, stockage, coûts/budgets, Container Registry, Container Apps, Bicep'
+  mission: Déployer le Carnet de candidatures sur Azure via Bicep, avec budget, alertes, tags et RBAC.
+  certification: AZ-104 (identité, gouvernance, stockage).
+  soft_skill: Priorisation, gestion de l'énergie.
+  career: '8–10 candidatures, 1 entretien blanc, 1 post (retour AZ-900), preuve : fil rouge Azure + budget/alertes.'
+  proof: Déploiement Bicep reproductible, budget 30 €/mois + alerte, tags, groupe de ressources sans secret, schéma réseau
+    dans le README.
+  resources:
+  - KodeKloud — playground Azure / labs
+  - 'Microsoft Learn — AZ-104 : Manage Azure identities and governance'
+  - 'Microsoft Learn — AZ-104 : Implement and manage storage'
+- week: 5
+  spiral: 2. Transposer (Azure)
+  theme: Terraform (state distant, modules), OIDC GitHub → Azure, CI/CD multi-env, Key Vault, managed identity
+  mission: Reproduire l'infrastructure Azure avec Terraform et déployer depuis GitHub Actions sans secret statique via OIDC.
+  certification: AZ-104 (calcul, réseau).
+  soft_skill: Pédagogie, documentation.
+  career: '10 candidatures, 5 contacts, 1 post ADR, preuve : terraform apply from scratch sans secret.'
+  proof: Terraform state distant verrouillé, modules, OIDC GitHub → Azure, pipeline multi-env, Key Vault, managed identity.
+  resources:
+  - KodeKloud — Terraform labs
+  - 'Microsoft Learn — AZ-104 : Deploy and manage Azure compute resources'
+  - 'Microsoft Learn — AZ-104 : Implement and manage virtual networking'
+- week: 6
+  spiral: 2. Transposer (Azure)
+  theme: 'Kubernetes : bases, KodeBox/KodeKloud labs, AKS ou Container Apps, Helm/Kustomize, probes, HPA, ingress, secrets,
+    GitOps (Argo CD)'
+  mission: Déployer le Carnet de candidatures en Kubernetes avec GitOps, probes et rollback.
+  certification: AZ-104 (fin S6, repli fin S7).
+  soft_skill: Collaboration asynchrone, sécurité/éthique.
+  career: '10–12 candidatures, 2 entretiens blancs, 1 post, CV v2, preuve : déploiement GitOps + rollback.'
+  proof: Déploiement GitOps reproductible, readiness probe, HPA, ingress, secrets, rollback documenté.
+  resources:
+  - KodeKloud — Kubernetes labs
+  - 'Microsoft Learn — AZ-104 : Monitor and maintain Azure resources'
+- week: 7
+  spiral: 2. Transposer (Azure)
+  theme: 'Durcissement : scans (Trivy, Dependabot, CodeQL), SBOM, signature d''image, Azure Policy, least privilege, secret
+    scanning, FinOps'
+  mission: Durcir la chaîne de livraison et l'infrastructure, produire un rapport sécurité et un plan de remédiation.
+  certification: AZ-104 passé, badges.
+  soft_skill: Éthique, veille.
+  career: '12 candidatures, 1 contribution OSS, 1 post (certif), preuve : rapport sécurité + plan de remédiation.'
+  proof: Rapport de scans, SBOM, image signée, politiques Azure, revue des moindres privilèges, rapport FinOps.
+  resources:
+  - KodeKloud — Kubernetes security / Trivy
+  - Microsoft Learn — Azure Policy
+- week: 8
+  spiral: 3. Opérer (prouver)
+  theme: 'Observabilité : OpenTelemetry, logs/métriques/traces, Azure Monitor/App Insights/Log Analytics, dashboards, SLI/SLO,
+    alertes, uptime checks'
+  mission: Instrumenter le Carnet de candidatures et mettre en place SLI/SLO, dashboards et alertes actionnables.
+  certification: Révisions.
+  soft_skill: Communication d'incident.
+  career: '12–15 candidatures, 5 contacts, 1 entretien blanc technique, preuve : dashboard + alertes testées.'
+  proof: Traces/métriques/logs corrélés, dashboard, SLI/SLO, alertes testées et documentées.
+  resources:
+  - KodeKloud — Prometheus / Grafana labs
+  - OpenTelemetry docs
+- week: 9
+  spiral: 3. Opérer (prouver)
+  theme: 'Fiabilité : test de charge k6, game day, incident simulé, post-mortem sans blâme, backups/restauration testés, RTO/RPO,
+    timeouts/retries/health checks'
+  mission: Exécuter un game day, provoquer un incident contrôlé et publier un post-mortem sans blâme avec actions correctives.
+  certification: Révisions.
+  soft_skill: Post-mortem, gestion du stress.
+  career: 12–15 candidatures, 2 entretiens blancs (technique + comportemental), post-mortem public.
+  proof: Rapport de test de charge, chronologie d'incident, post-mortem sans blâme, restauration testée avec RTO/RPO mesurés.
+  resources:
+  - KodeKloud — chaos / reliability labs
+  - k6 docs
+- week: 10
+  spiral: 3. Opérer (prouver)
+  theme: 'Capstone : multi-env dev/staging/prod, démo vidéo 5 min, README recruteur, article technique, 2e mini-projet ou
+    contribution OSS'
+  mission: 'Finaliser le capstone : environnements séparés, démo de 5 minutes, README recruteur et article technique.'
+  certification: Examens blancs.
+  soft_skill: Prise de parole, démo, entretien/négociation.
+  career: 15 candidatures, 5 contacts, 2 entretiens blancs complets, 2 posts, portfolio prêt.
+  proof: Démo vidéo 5 min, README recruteur, article technique, pipeline multi-env documenté.
+  resources:
+  - KodeKloud Engineer Pro — labs ciblés
+  - GitHub Pages docs
+- week: 11
+  spiral: 4. Sprint emploi
+  theme: Entretien technique, maintenance du fil rouge, KodeKloud Engineer Pro/labs ciblés, révisions
+  mission: 'Passer en rythme sprint emploi : 15–20 candidatures ciblées, entretiens blancs et maintenance du fil rouge.'
+  certification: Révisions.
+  soft_skill: Entretien, storytelling, négociation.
+  career: 15–20 candidatures ciblées, 5–8 contacts/semaine, 2–3 entretiens blancs, démos.
+  proof: Tableau de bord carrière à jour, au moins 3 histoires STAR, démos répétées.
+  resources:
+  - KodeKloud — examens blancs et labs ciblés
+- week: 12
+  spiral: 4. Sprint emploi
+  theme: Comblement des lacunes révélées par les entretiens, révisions, 1 pattern niveau 4
+  mission: Transformer les retours d'entretiens en corrections concrètes et décrocher une offre.
+  certification: Révisions.
+  soft_skill: Autonomie, veille.
+  career: 15–20 candidatures, entretiens réels, négociation, rétrospective + plan de continuation.
+  proof: Rétrospective publique, plan de continuation 30 jours, offre ou plan d'action si poursuite.
+  resources:
+  - KodeKloud — révisions ciblées

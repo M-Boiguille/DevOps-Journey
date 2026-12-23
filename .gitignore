@@ -1,0 +1,25 @@
+# Secrets et configuration locale
+.env
+.env.*
+!.env.example
+*.secret
+*.pem
+*.key
+
+# Données locales du fil rouge
+*.db
+*.sqlite
+*.sqlite3
+fil-rouge/carnet.db
+
+# Python / Node / IDE
+__pycache__/
+*.pyc
+.venv/
+venv/
+node_modules/
+.DS_Store
+*.swp
+*.swo
+.idea/
+.vscode/
